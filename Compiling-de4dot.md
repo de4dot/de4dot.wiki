@@ -5,7 +5,7 @@
     git submodule update
 
 ## Downloading tarballs
-Download de4dot source and my Mono.Cecil fork. Extract cecil to a cecil sub dir inside the de4dot source dir.
+Download de4dot source code and my Mono.Cecil fork. Extract cecil code to a cecil sub dir inside the de4dot source dir.
 
 ## Compile
-Use VS2010.
+Use VS2010. The code only requires .NET 2.0, so it should be possible to compile it with VS2005 if you make some code changes.
