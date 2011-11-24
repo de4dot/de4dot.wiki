@@ -1,6 +1,7 @@
 ### Best way to get the source code
     git clone git://github.com/0xd4d/de4dot.git
     cd de4dot
+    sed -i 's!git@github\.com:0xd4d/cecil\.git!git://github.com/0xd4d/cecil.git!' .gitmodules
     git submodule init
     git submodule update
 
