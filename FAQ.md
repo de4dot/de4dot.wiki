@@ -18,7 +18,7 @@ If two or more obfuscators are detected, de4dot will print that and a descriptio
 
 You need to figure out in which order the obfuscators were used and deobfuscate it in reverse order. You should also use --keep-types to preserve metadata tokens in case the next obfuscator uses hard coded metadata tokens to decrypt eg. strings.
 
-The -p XX option can be used to force detection of an obfuscator, where XX is the type of the obfuscator, eg. sa for SmartAssembly. `de4dot -h` will show all types.
+The -p XX option can be used to force detection of an obfuscator, where XX is the type of the obfuscator. `de4dot -h` will show all types.
 
 Assume filename.dll has been obfuscated by `sa` followed by `ef`, then you should use these commands:
 
