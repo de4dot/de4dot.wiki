@@ -1,5 +1,3 @@
-## FAQ
-
 ### How to deobfuscate but make sure metadata tokens stay the same?
 
 Use --keep-types and no method, type or anything else will be removed from the file. All types, methods, fields, properties and events should have the same metadata token after deobfuscation. To make sure parameter metadata tokens stay the same, also use --dont-rename.
