@@ -25,3 +25,15 @@ Assume filename.dll has been obfuscated by `sa` followed by `ef`, then you shoul
     del tmp.dll
 
 The output will be in `cleaned-file.dll`.
+
+### How do I decrypt strings in an assembly obfuscated by an unsupported obfuscator?
+
+First you must figure out the metadata token of the string decrypter. You can use Simple Assembly Explorer (SAE). Locate the string decrypter and hover the mouse over the method name and you should see something like 06001234. That's the method's metadata token.
+
+    de4dot filename.dll --strtyp delegate --strtok 06001234
+
+If it has more than one string decrypter, just append more `--strtok 06xxxxxx` like so:
+
+    de4dot filename.dll --strtyp delegate --strtok 06001234 --strtok 06001235 --strtok 06001236
+
+`--strtyp delegate` will create a dynamic method and simply call the string decrypter and let it decrypt the string for us. `--strtype emulate` needs to be used if the string decrypter detects dynamic methods. If you suspect the assembly to be malware, you should only do this in a sandbox since unknown code is executed.
