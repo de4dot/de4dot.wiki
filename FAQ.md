@@ -48,10 +48,10 @@ It could also happen if you deobfuscate an assembly, A.dll, but there's another 
 
     de4dot A.dll B.dll
 
-### After deobfuscating a .NET Reactor obfuscated assembly, I see methods containing only 'throw (uint)-559038242'.
+### After deobfuscating a .NET Reactor obfuscated assembly, I see methods with only a 'throw (uint)-559038242' statement.
 
 That throw is actually `throw 0xDEADCODE`. Those methods are encrypted native (x86 code) methods and the throw won't execute at run time. The method body will be replaced with the real method at run time by the obfuscator's methods decryptor. You'll know when there are native methods left in the image if you see something like this after deobufscation:
 
     Re-encrypted 10/73 native methods
 
-A future version of de4dot may convert those back to [CIL](http://en.wikipedia.org/wiki/Common_Intermediate_Language) code.
+In this example, there are 10 methods left that are still native methods. The remaining 63 methods were converted back to CIL code or deleted from the image. A future version of de4dot may convert the remaining native methods back to [CIL](http://en.wikipedia.org/wiki/Common_Intermediate_Language) code.
