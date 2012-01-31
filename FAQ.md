@@ -54,4 +54,4 @@ That throw is actually `throw 0xDEADCODE`. Those methods are encrypted native (x
 
     Re-encrypted 10/73 native methods
 
-In this example, there are 10 methods left that are still native methods. The remaining 63 methods were converted back to CIL code or deleted from the image. A future version of de4dot may convert the remaining native methods back to [CIL](http://en.wikipedia.org/wiki/Common_Intermediate_Language) code.
+In this example, there are 10 methods left that are still native methods. The remaining 63 methods were converted back to [CIL](http://en.wikipedia.org/wiki/Common_Intermediate_Language) code or deleted from the image. A future version of de4dot may convert the remaining native methods back to [CIL](http://en.wikipedia.org/wiki/Common_Intermediate_Language) code.
