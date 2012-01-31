@@ -50,7 +50,7 @@ It could also happen if you deobfuscate an assembly, A.dll, but there's another 
 
 ### After deobfuscating a .NET Reactor obfuscated assembly, I see methods with only a 'throw (uint)-559038242' statement.
 
-That throw is actually `throw 0xDEADCODE`. Those methods are encrypted native (x86 code) methods and the throw won't execute at run time. The method body will be replaced with the real method at run time by the obfuscator's methods decryptor. You'll know when there are native methods left in the image if you see something like this after deobufscation:
+That throw is actually `throw 0xDEADCODE`. Those methods are encrypted native (x86 code) methods and the throw won't execute at run time. The method body will be replaced with the real method at run time by the obfuscator's methods decryptor. You'll know when there are native methods left in the image if you see something like this after deobfuscation:
 
     Re-encrypted 10/73 native methods
 
