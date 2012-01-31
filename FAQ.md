@@ -47,3 +47,11 @@ It could happen when a resource isn't renamed when the class that uses it has be
 It could also happen if you deobfuscate an assembly, A.dll, but there's another assembly, B.dll, that has a reference to A, and that reference has been renamed in A.dll but not in B.dll. In this case, you must deobfuscate both A.dll and B.dll to make sure all references to A.dll in B.dll also are renamed.
 
     de4dot A.dll B.dll
+
+### After deobfuscating a .NET Reactor obfuscated assembly, I see methods containing only 'throw (uint)-559038242'.
+
+That throw is actually `throw 0xDEADCODE`. Those methods are encrypted native (x86 code) methods and the throw won't execute at run time. The method body will be replaced with the real method at run time by the obfuscator's methods decryptor. You'll know when there are native methods left in the image if you see something like this after deobufscation:
+
+    Re-encrypted 10/73 native methods
+
+A future version of de4dot may convert those back to [CIL](http://en.wikipedia.org/wiki/Common_Intermediate_Language) code.
