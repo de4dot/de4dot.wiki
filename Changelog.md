@@ -1,3 +1,8 @@
+###v1.6.0 - Feb 12 2012
+- Added CodeVeil support (v3.2 - v5.0)
+- Added Spices.Net support
+- Fixed Mono.Cecil crash when methods contained encrypted instructions
+
 ###v1.5.1 - Feb 01 2012
 
 - BUGFIX: Fixed a crash when deobfuscating some SA obfuscated files
