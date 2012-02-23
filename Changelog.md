@@ -1,3 +1,7 @@
+###v1.6.1 - Feb 23 2012
+- N00b proofed de4dot.exe: pause before exiting if started from explorer.exe
+- Fixed a bug (Issue #24)
+
 ###v1.6.0 - Feb 12 2012
 - Added CodeVeil support (v3.2 - v5.0)
 - Added Spices.Net support
