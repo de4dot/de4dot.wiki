@@ -1,3 +1,8 @@
+###v1.7.0 - Mar 01 2012
+- MaxtoCode is now supported
+- Full Eazfuscator.NET support (static decryption of strings, assemblies, resources)
+- Added CF 2.0 and 3.5 assembly search paths
+
 ###v1.6.1 - Feb 23 2012
 - N00b proofed de4dot.exe: pause before exiting if started from explorer.exe
 - Fixed a bug (Issue #24)
