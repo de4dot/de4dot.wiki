@@ -1,3 +1,8 @@
+###v1.7.1 - Mar 08 2012
+- Added support for latest Eazfuscator.NET (3.3)
+- MaxtoCode name regex was updated
+- Fixed two renamer bugs
+
 ###v1.7.0 - Mar 01 2012
 - MaxtoCode is now supported
 - Full Eazfuscator.NET support (static decryption of strings, assemblies, resources)
