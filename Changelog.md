@@ -1,3 +1,7 @@
+###v1.7.2 - Mar 11 2012
+- Added support for a new Eazfuscator 3.3 version released 1-2 days ago
+- Updated detection of SA v2 string decrypter
+
 ###v1.7.1 - Mar 08 2012
 - Added support for latest Eazfuscator.NET (3.3)
 - MaxtoCode name regex was updated
