@@ -14,4 +14,4 @@ In the de4dot root dir:
     sn -k de4dot.snk
 
 ### Compile
-Use VS2010. The code only requires .NET 2.0, so it should be possible to compile it with VS2005 if you make some code changes.
+Use VS2010. VS2008 could work but I never tried it. VS2005 won't work since it doesn't support C# 'var'.
