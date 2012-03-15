@@ -1,9 +1,14 @@
+###v1.7.3 - Mar 15 2012
+- Added support for latest Crypto Obfuscator 2012 version
+- Added support for latest DeepSea 4.0.4 version
+- Added support for latest Eazfuscator.NET version (3.3.136)
+
 ###v1.7.2 - Mar 11 2012
-- Added support for a new Eazfuscator 3.3 version released 1-2 days ago
+- Added support for a new Eazfuscator 3.3 version (3.3.134) released 1-2 days ago
 - Updated detection of SA v2 string decrypter
 
 ###v1.7.1 - Mar 08 2012
-- Added support for latest Eazfuscator.NET (3.3)
+- Added support for latest Eazfuscator.NET (3.3.128)
 - MaxtoCode name regex was updated
 - Fixed two renamer bugs
 
