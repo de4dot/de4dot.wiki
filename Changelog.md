@@ -1,3 +1,12 @@
+###v1.7.4 - Mar 23 2012
+- Supports the latest Eazfuscator.NET version (3.3.143)
+- Supports Compact Framework assemblies obfuscated with Eazfuscator.NET
+- Supports Silverlight assemblies obfuscated with Eazfuscator.NET
+- Supports Silverlight assemblies obfuscated with DeepSea
+- Restores resource names ending in ".g.resources" (Spices.Net)
+- Some WinForm property names weren't restored. Now they are.
+- Added some more assembly search paths.
+
 ###v1.7.3 - Mar 15 2012
 - Added support for latest Crypto Obfuscator 2012 version
 - Added support for latest DeepSea 4.0.4 version
