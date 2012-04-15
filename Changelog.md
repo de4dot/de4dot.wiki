@@ -1,3 +1,15 @@
+###v1.8.0 - Apr 15 2012
+- Supports CliSecure 6.0
+	- Devirtualizes CSVM code
+	- Dynamic decryption of methods encrypted with the new encryption algorithm
+- Supports the latest Eazfuscator.NET build
+- Supports the latest Crypto Obfuscator build
+- MaxtoCode
+	- Supports the latest build
+	- Decrypts encrypted strings
+	- Better MC detection
+- Updated Skater.NET string decrypter
+
 ###v1.7.4 - Mar 23 2012
 - Supports the latest Eazfuscator.NET version (3.3.143)
 - Supports Compact Framework assemblies obfuscated with Eazfuscator.NET
