@@ -1,3 +1,6 @@
+###v1.8.1 - Apr 15 2012
+- Supports the latest Crypto Obfuscator build
+
 ###v1.8.0 - Apr 15 2012
 - Supports CliSecure 6.0
 	- Devirtualizes CSVM code
