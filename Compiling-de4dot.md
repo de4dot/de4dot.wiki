@@ -13,5 +13,12 @@ In the de4dot root dir:
 
     sn -k de4dot.snk
 
+You'll also need to update the public key in a few `InternalsVisibleTo` attributes, eg. in `de4dot.cui/Properties/AssemblyInfo.cs`. Here's how to get your public key from the de4dot.snk strong name key file you created earlier:
+
+    sn -p de4dot.snk de4dot.pub
+    sn -tp de4dot.pub
+
+The longest key it shows (on multiple lines) is your public key.
+
 ### Compile
 Use VS2010. VS2008 could work but I never tried it. VS2005 won't work since it doesn't support C# 'var'.
