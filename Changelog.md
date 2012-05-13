@@ -1,3 +1,11 @@
+###v1.8.2 - May 13 2012
+- Supports the latest build of CliSecure (now called Agile.NET)
+- Supports older CliSecure versions (1.x-5)
+- Supports the latest build of MaxtoCode
+- Supports the latest build of DeepSea
+- Updated Eazfuscator.NET deobfuscator
+- Updated Skater.NET string decrypter
+
 ###v1.8.1 - Apr 15 2012
 - Supports the latest Crypto Obfuscator build
 
