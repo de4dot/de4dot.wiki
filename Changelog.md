@@ -1,3 +1,6 @@
+###v1.8.3 - May 15 2012
+- Supports the latest build of Agile.NET
+
 ###v1.8.2 - May 13 2012
 - Supports the latest build of CliSecure (now called Agile.NET)
 - Supports older CliSecure versions (1.x-5)
