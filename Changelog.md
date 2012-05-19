@@ -1,3 +1,6 @@
+###v1.8.4 - May 19 2012
+- Supports the latest build of Agile.NET
+
 ###v1.8.3 - May 15 2012
 - Supports the latest build of Agile.NET
 
