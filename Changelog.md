@@ -1,3 +1,7 @@
+###v1.8.5 - Jun 02 2012
+- Supports the latest build of Agile.NET
+- Fix some Mono.Cecil antis
+
 ###v1.8.4 - May 19 2012
 - Supports the latest build of Agile.NET
 
