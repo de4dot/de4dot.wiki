@@ -1,3 +1,8 @@
+###v1.8.6 - Jun 27 2012
+- Supports the latest CryptoObfuscator build
+- Supports the latest Agile.NET build
+- Fixed a crash in Eazfuscator.NET string decrypter
+
 ###v1.8.5 - Jun 02 2012
 - Supports the latest build of Agile.NET
 - Fixed some Mono.Cecil antis
