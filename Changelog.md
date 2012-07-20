@@ -1,3 +1,7 @@
+###v1.8.7 - Jul 20 2012
+- Supports the latest MaxtoCode build
+- Fixed a few bugs
+
 ###v1.8.6 - Jun 27 2012
 - Supports the latest CryptoObfuscator build
 - Supports the latest Agile.NET build
