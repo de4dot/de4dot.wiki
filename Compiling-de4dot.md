@@ -21,4 +21,4 @@ You'll also need to update the public key in a few `InternalsVisibleTo` attribut
 The longest key it shows (on multiple lines) is your public key.
 
 ### Compile
-Use VS2010. VS2008 could work but I never tried it. VS2005 won't work since it doesn't support C# 'var'.
+Use VS2008 or VS2010. If you use VS2008, you must update the VS version number at the top of the .sln file from `11.00` to `10.00`. To debug it with VS2008, remove `<supportedRuntime version="v4.0"/>` from all App.config files.
