@@ -1,3 +1,13 @@
+###v1.9.0 - Jul 24 2012
+- CodeFort is now supported
+- CodeWall is now supported
+- ILProtector is now supported
+- MPRESS is now supported
+- Rummage is now supported
+- Updated the Babel.NET deobfuscator code
+- Updated the Crypto Obfuscator deobfuscator code
+- Can now be compiled with VS2008
+
 ###v1.8.7 - Jul 20 2012
 - Supports the latest MaxtoCode build
 - Fixed a few bugs
