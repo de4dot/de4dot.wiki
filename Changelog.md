@@ -1,3 +1,7 @@
+###v1.9.1 - Aug 21 2012
+- Supports the latest CryptoObfuscator build
+- Fixed some Mono.Cecil antis and bugs
+
 ###v1.9.0 - Jul 24 2012
 - CodeFort is now supported
 - CodeWall is now supported
