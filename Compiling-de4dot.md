@@ -11,7 +11,7 @@ This requires git and is recommended since you will always have the latest sourc
 
 ### Downloading tarballs
 
-If you don't want to use git or can't install it for some reason, you can download the source code. Download de4dot's source code and the latest [dnlib](https://github.com/0xd4d/dnlib) code. Extract dnlib code to a dnlib sub directory inside the de4dot source directory.
+If you don't want to use git or can't install it for some reason, you can download the source code. Download de4dot's source code and the correct [dnlib](https://github.com/0xd4d/dnlib) code. Extract dnlib code to a dnlib sub directory inside the de4dot source directory. If it fails to compile, make sure you use the same dnlib version that I used. Go to https://github.com/0xd4d/de4dot and you'll see a hex link (eg. *dnlib @ dc2d367*) to the dnlib version I used. From there you can download the same sources I used.
 
 ### Creating the strong name key file
 
