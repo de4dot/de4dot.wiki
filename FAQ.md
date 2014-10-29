@@ -38,7 +38,7 @@ The output will be in `cleaned-file.dll`.
 
 ### How do I decrypt strings in an assembly obfuscated by an unsupported obfuscator?
 
-First you must figure out the metadata token of the string decrypter. You can use [Simple Assembly Explorer](http://code.google.com/p/simple-assembly-explorer/) (SAE). Locate the string decrypter and hover the mouse over the method name and you should see something like `06001234`. That's the method's metadata token. The following command will dynamically decrypt the strings:
+First you must figure out the metadata token of the string decrypter. You can use [Simple Assembly Explorer](http://code.google.com/p/simple-assembly-exploror/) (SAE). Locate the string decrypter and hover the mouse over the method name and you should see something like `06001234`. That's the method's metadata token. The following command will dynamically decrypt the strings:
 
     de4dot filename.dll --strtyp delegate --strtok 06001234
 
