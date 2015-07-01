@@ -2,12 +2,11 @@
 
 This requires git and is recommended since you will always have the latest source code when you pull in the latest changes.
 
-
+```sh
     git clone https://github.com/0xd4d/de4dot.git
     cd de4dot
-    sed -i 's!git@github\.com:0xd4d/dnlib\.git!https://github.com/0xd4d/dnlib.git!' .gitmodules
-    git submodule init
-    git submodule update
+    git submodule update --init --recursive
+```
 
 ### Downloading tarballs
 
