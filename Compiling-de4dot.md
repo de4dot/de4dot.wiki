@@ -15,3 +15,13 @@ If you don't want to use git or can't install it for some reason, you can downlo
 ### Compile
 
 Use VS2008 or VS2010. If you use VS2008, you must update the VS version number at the top of the .sln file from `11.00` to `10.00`. To debug it with VS2008, remove `<supportedRuntime version="v4.0"/>` from all `App.config` files.
+
+### Compiling on \*nix
+
+If using Mono to compile on \*nix systems, run the following command in the de4dot directory:
+
+```sh
+xbuild /p:PostBuildEvent=
+```
+
+Without `/p:PostBuildEvent=`, errors will likely occur when executing the post build events (which only copies license files).
