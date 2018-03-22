@@ -3,9 +3,7 @@
 This requires git and is recommended since you will always have the latest source code when you pull in the latest changes.
 
 ```sh
-    git clone https://github.com/0xd4d/de4dot.git
-    cd de4dot
-    git submodule update --init --recursive
+git clone --recursive https://github.com/0xd4d/de4dot.git
 ```
 
 ### Downloading tarballs
